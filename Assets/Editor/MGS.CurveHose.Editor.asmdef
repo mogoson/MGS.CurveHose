@@ -1,0 +1,19 @@
+{
+    "name": "MGS.CurveHose.Editor",
+    "rootNamespace": "",
+    "references": [
+        "MGS.CurveHose",
+        "MGS.Curve"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
