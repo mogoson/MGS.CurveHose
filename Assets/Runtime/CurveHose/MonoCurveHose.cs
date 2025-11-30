@@ -82,9 +82,19 @@ namespace MGS.CurveHose
 
         protected override void Reset()
         {
-            mesh = new Mesh { name = $"{nameof(MonoCurveHose)}" };
-            mesh.MarkDynamic();
+            mesh = CreateMesh();
             base.Reset();
+        }
+
+        /// <summary>
+        /// Create mesh instance for hose.
+        /// </summary>
+        /// <returns></returns>
+        protected virtual Mesh CreateMesh()
+        {
+            var mesh = new Mesh { name = $"{nameof(MonoCurveHose)}" };
+            mesh.MarkDynamic();
+            return mesh;
         }
 
         /// <summary>
@@ -93,6 +103,12 @@ namespace MGS.CurveHose
         /// <param name="curve"></param>
         public override void OnCurveRebuild(IMonoCurve curve)
         {
+#if UNITY_EDITOR
+            if (mesh == null)
+            {
+                mesh = CreateMesh();
+            }
+#endif
             Rebuild(mesh, curve);
             OnMeshRebuild(mesh);
             Renderer.localBounds = mesh.bounds;
