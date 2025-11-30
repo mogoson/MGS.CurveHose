@@ -1,0 +1,17 @@
+{
+    "name": "MGS.CurveHose.Sample",
+    "rootNamespace": "",
+    "references": [
+        "MGS.Curve",
+        "MGS.CurveHose"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
