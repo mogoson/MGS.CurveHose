@@ -1,0 +1,25 @@
+{
+    "name": "com.mgs.curvehose",
+    "version": "1.0.0",
+    "displayName": "Curve Hose",
+    "description": "Render dynamic hose mesh base on mono curve.",
+    "unity": "2021.3",
+    "keywords": [
+        "curve",
+        "mesh",
+        "hose",
+        "hermite"
+    ],
+    "author": {
+        "name": "Mogoson",
+        "email": "mogoson@outlook.com",
+        "url": "https://github.com/mogoson"
+    },
+    "samples": [
+        {
+            "displayName": "Sample",
+            "description": "Sample for render dynamic hose mesh base on mono curve.",
+            "path": "Samples~/Sample"
+        }
+    ]
+}
